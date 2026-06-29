@@ -1,0 +1,97 @@
+================================================================
+        IT HELPDESK - SUPPORT TICKET
+================================================================
+
+TICKET NUMBER  : TKT-2024-0001
+DATE           : 29-June-2024
+SUBMITTED BY   : Logesh S
+EMAIL          : logesh@example.com
+
+----------------------------------------------------------------
+TICKET INFORMATION
+----------------------------------------------------------------
+Department     : IT Support
+Category       : Software Issue
+Priority       : High
+Status         : Open
+
+----------------------------------------------------------------
+SUBJECT
+----------------------------------------------------------------
+Software Installation Failed — Unable to Complete Setup
+
+----------------------------------------------------------------
+DESCRIPTION
+----------------------------------------------------------------
+
+I am unable to install the required software on my workstation.
+The installation process is failing repeatedly and I am unable
+to proceed with my daily work tasks due to this issue.
+
+ISSUE DETAILS:
+--------------
+  - Installation starts but terminates midway without completing
+  - An error message appears during the setup process
+  - The software is not appearing in the installed programs list
+    after the failed installation attempt
+  - Attempted multiple times but the issue persists every time
+
+IMPACT:
+-------
+  - Unable to perform work tasks that depend on this software
+  - Productivity is severely affected
+  - Work deliverables are getting delayed due to this issue
+  - Team collaboration is also impacted as the tool is required
+    for daily operations
+
+STEPS ALREADY TRIED:
+--------------------
+  1. Restarted the system and attempted reinstallation
+  2. Ran the installer as Administrator (Right-click > Run as Admin)
+  3. Checked available disk space — sufficient space is available
+     (More than 10 GB free)
+  4. Verified internet connection — connection is stable
+  5. Disabled antivirus temporarily and retried — still failed
+  6. Downloaded fresh copy of the installer and retried
+
+SYSTEM DETAILS:
+---------------
+  Operating System  : Windows 10 Pro (64-bit)
+  System Model      : Dell Latitude 5510
+  RAM               : 8 GB
+  Processor         : Intel Core i5 10th Gen
+  Software Name     : Microsoft Office 2021
+  Installer Version : Office 2021 Professional Plus
+  Error Message     : "Error 1603 - A fatal error occurred
+                       during installation. Please contact
+                       your support team."
+
+ATTACHMENTS:
+------------
+  - screenshot_error.png  (Error message screenshot)
+  - installer_log.txt     (Installation log file)
+
+REQUEST:
+--------
+  Kindly assist in resolving this software installation issue
+  at the earliest as it is critically impacting my work output.
+
+  Please let me know if remote access to my system is required
+  for further diagnosis and resolution.
+
+  Available for remote session: Monday to Friday, 9 AM to 6 PM
+
+----------------------------------------------------------------
+REPORTER DETAILS
+----------------------------------------------------------------
+Name           : Logesh S
+Employee ID    : EMP004
+Department     : Application Support
+Phone          : +91 98765 43214
+Email          : logesh@example.com
+Location       : Chennai, Tamil Nadu
+
+----------------------------------------------------------------
+        Thank you for your support!
+        IT Helpdesk Team — helpdesk@company.com
+================================================================
